@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AmouNTHILL – budżet domowy bez stresu</title>
+<meta name="description" content="AmouNTHILL to aplikacja do budżetu domowego: wydatki głosem i z paragonu, prognoza końca miesiąca, skarbonki i wspólny budżet z domownikami.">
+<link rel="icon" href="img/ikona.png">
+<style>
+  :root {
+    --bg: #5A4232; --surface: #4C3829; --high: #6A4F3D;
+    --ink: #FBF6EC; --muted: #D3C2AC; --accent: #A9C98E; --on-accent: #2E2A24;
+    --cut: 8px;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 Figtree, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  details {
+    background: var(--surface); margin: 0 0 12px;
+    clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+  }
+  summary {
+    cursor: pointer; list-style: none; padding: 16px 18px;
+    font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 12px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "▾"; margin-left: auto; color: var(--muted); transition: transform .2s; }
+  details[open] summary::after { transform: rotate(180deg); }
+  .hex {
+    width: 30px; height: 34px; flex-shrink: 0; background: var(--accent); color: var(--on-accent);
+    display: grid; place-items: center; font-size: 14px; font-weight: 800;
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  }
+  .body { padding: 0 18px 18px; }
+  ol { margin: 0; padding-left: 22px; }
+  li { margin: 0 0 10px; }
+  li::marker { color: var(--accent); font-weight: 700; }
+  b { color: var(--ink); }
+  .path { color: var(--muted); }
+  a { color: var(--accent); font-weight: 700; }
+  .note {
+    background: var(--high); padding: 12px 14px; margin: 12px 0 0; color: var(--ink);
+    clip-path: polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%, 0 calc(100% - var(--cut)), 0 var(--cut));
+  }
+  h2 { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 32px 0 12px; }
+  footer { color: var(--muted); font-size: 14px; margin-top: 40px; }
+
+  main { max-width: 960px; }
+  .hero { display: grid; gap: 28px; align-items: center; padding: 24px 0 8px; }
+  @media (min-width: 760px) { .hero { grid-template-columns: 1fr 300px; } }
+  .brand { display: flex; align-items: center; gap: 14px; margin: 0 0 20px; }
+  .brand img { width: 56px; height: 56px; border-radius: 14px; }
+  .brand span { font-weight: 800; font-size: 20px; letter-spacing: .02em; }
+  .hero h1 { font-size: clamp(34px, 6vw, 48px); line-height: 1.08; margin: 0 0 16px; }
+  .hero p { font-size: 18px; color: var(--muted); margin: 0 0 24px; max-width: 34em; }
+  .soon {
+    display: inline-block; background: var(--accent); color: var(--on-accent); font-weight: 800;
+    padding: 12px 20px;
+    clip-path: polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%, 0 calc(100% - var(--cut)), 0 var(--cut));
+  }
+  .phone { width: 100%; max-width: 300px; justify-self: center; border-radius: 28px; display: block; }
+  .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .card {
+    background: var(--surface); padding: 18px 20px;
+    clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+  }
+  .card h3 { margin: 0 0 6px; font-size: 18px; display: flex; gap: 12px; align-items: center; }
+  .card p { margin: 0; color: var(--muted); }
+  .shots { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+  .shots img { width: 100%; border-radius: 20px; display: block; }
+  footer a { margin-right: 16px; }
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div>
+    <div class="brand"><img src="img/ikona.png" alt="" width="56" height="56"><span>AmouNTHILL</span></div>
+    <h1>Budżet domowy bez stresu</h1>
+    <p>Zapisuj wydatki głosem albo zdjęciem paragonu, sprawdzaj, ile zostanie do końca miesiąca, i odkładaj na swoje cele. Sam albo razem z domownikami.</p>
+    <span class="soon">Wkrótce w App Store i Google Play</span>
+  </div>
+  <img class="phone" src="img/1-ksiega.jpg" alt="Ekran wydatków w AmouNTHILL" width="414" height="900">
+</section>
+<h2>Co potrafi</h2>
+<div class="grid">
+<div class="card"><h3><span class="hex">1</span>Wydatki w sekundę</h3><p>Podyktuj, sfotografuj paragon albo wpisz kwotę. Kategorię podpowie aplikacja.</p></div>
+<div class="card"><h3><span class="hex">2</span>Prognoza końca miesiąca</h3><p>Widzisz, ile zostanie po opłatach i jak wydatki zmieniają się z miesiąca na miesiąc.</p></div>
+<div class="card"><h3><span class="hex">3</span>Skarbonki i cele</h3><p>Odkładaj na wakacje, poduszkę albo IKE i patrz, jak rosną oszczędności.</p></div>
+<div class="card"><h3><span class="hex">4</span>Mou, Twoja asystentka</h3><p>Zapytaj o swoje wydatki zwykłym językiem. Mou policzy i podsumuje.</p></div>
+<div class="card"><h3><span class="hex">5</span>Wspólny budżet</h3><p>Zaproś domowników kodem. Wspólne wpisy widzą wszyscy, prywatne tylko autor.</p></div>
+<div class="card"><h3><span class="hex">6</span>Prywatnie, bez konta</h3><p>Bez logowania wszystko zostaje w telefonie. Konto jest potrzebne tylko do synchronizacji.</p></div>
+</div>
+<h2>Jak wygląda</h2>
+<div class="shots">
+<img src="img/1-ksiega.jpg" alt="Lista wydatków z drzewkami kategorii" loading="lazy" width="414" height="900">
+<img src="img/2-prognoza.jpg" alt="Prognoza na koniec miesiąca" loading="lazy" width="414" height="900">
+<img src="img/3-bilanse.jpg" alt="Bilanse miesięcy" loading="lazy" width="414" height="900">
+<img src="img/5-skarbonki.jpg" alt="Skarbonki i oszczędności" loading="lazy" width="414" height="900">
+</div>
+<h2>Premium</h2>
+<p>Podstawowe funkcje są bezpłatne. Premium (miesięczne albo roczne) zdejmuje limity, na przykład liczbę paragonów czytanych przez AI, i otwiera dodatkowe funkcje. Subskrypcję kupujesz i anulujesz w sklepie z aplikacjami.</p>
+<h2>Pomoc i dokumenty</h2>
+<div class="grid">
+<div class="card"><h3>Kontakt</h3><p>Pytania, błędy, reklamacje: <a href="mailto:domlip12@icloud.com">domlip12@icloud.com</a></p></div>
+<div class="card"><h3>Płatności telefonem</h3><p><a href="platnosci/">Co zrobić, gdy płatności się nie zapisują</a></p></div>
+</div>
+<footer>
+<a href="regulamin/">Regulamin</a><a href="prywatnosc/">Polityka prywatności</a><a href="usun-konto/">Usuwanie konta</a><a href="regulamin/en/">Terms (EN)</a><a href="prywatnosc/en/">Privacy (EN)</a>
+<p>© 2026 Dominik Lipiński</p>
+</footer>
+</main>
+</body>
+</html>

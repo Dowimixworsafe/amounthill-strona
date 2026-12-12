@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regulamin AmouNTHILL</title>
+<style>
+  :root {
+    --bg: #5A4232; --surface: #4C3829; --high: #6A4F3D;
+    --ink: #FBF6EC; --muted: #D3C2AC; --accent: #A9C98E; --on-accent: #2E2A24;
+    --cut: 8px;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 Figtree, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  details {
+    background: var(--surface); margin: 0 0 12px;
+    clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+  }
+  summary {
+    cursor: pointer; list-style: none; padding: 16px 18px;
+    font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 12px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "▾"; margin-left: auto; color: var(--muted); transition: transform .2s; }
+  details[open] summary::after { transform: rotate(180deg); }
+  .hex {
+    width: 30px; height: 34px; flex-shrink: 0; background: var(--accent); color: var(--on-accent);
+    display: grid; place-items: center; font-size: 14px; font-weight: 800;
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  }
+  .body { padding: 0 18px 18px; }
+  ol { margin: 0; padding-left: 22px; }
+  li { margin: 0 0 10px; }
+  li::marker { color: var(--accent); font-weight: 700; }
+  b { color: var(--ink); }
+  .path { color: var(--muted); }
+  a { color: var(--accent); font-weight: 700; }
+  .note {
+    background: var(--high); padding: 12px 14px; margin: 12px 0 0; color: var(--ink);
+    clip-path: polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%, 0 calc(100% - var(--cut)), 0 var(--cut));
+  }
+  h2 { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 32px 0 12px; }
+  footer { color: var(--muted); font-size: 14px; margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+<p><a href="en/">English</a></p>
+<h1>Regulamin AmouNTHILL</h1>
+<p>Obowiązuje od 13 grudnia 2026.</p>
+<h2>1. Postanowienia ogólne</h2>
+<ol>
+<li>Regulamin określa zasady korzystania z aplikacji mobilnej AmouNTHILL (dalej: Aplikacja), w tym zasady świadczenia usług drogą elektroniczną w rozumieniu ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.</li>
+<li>Usługodawcą jest Dominik Lipiński, kontakt: <strong>domlip12@icloud.com</strong> (dalej: Usługodawca).</li>
+<li>Korzystając z Aplikacji, akceptujesz Regulamin. Jeśli się z nim nie zgadzasz, nie korzystaj z Aplikacji.</li>
+<li>Zasady przetwarzania danych osobowych opisuje <a href="/amounthill-strona/prywatnosc/">Polityka prywatności</a>, dostępna w Aplikacji w Ustawieniach, w sekcji „Dokumenty".</li>
+</ol>
+<h2>2. Czym jest Aplikacja</h2>
+<ol>
+<li>Aplikacja służy do prowadzenia osobistego albo domowego budżetu: zapisywania wydatków, wpływów i oszczędności, planowania limitów i celów oraz przeglądania prognoz i podsumowań.</li>
+<li>Aplikacja może korzystać z funkcji urządzenia i usług zewnętrznych: rozpoznawania tekstu i mowy, modelu AI do porządkowania paragonów i kategorii, płatności telefonem (Skróty na iPhonie, powiadomienia Google Wallet na Androidzie) oraz synchronizacji w chmurze.</li>
+<li><strong>Aplikacja nie jest doradztwem finansowym, inwestycyjnym, podatkowym ani prawnym.</strong> Prognozy, podsumowania, wyceny obligacji i ETF-ów, informacje o kontach IKE, IKZE i OKI oraz podpowiedzi mają charakter wyłącznie informacyjny i szacunkowy. Decyzje finansowe podejmujesz samodzielnie.</li>
+<li>Wyniki odczytu paragonów, zrzutów, faktur, raportów brokerów i dyktowania mogą zawierać błędy. Przed zapisaniem sprawdź kwoty i kategorie.</li>
+</ol>
+<h2>3. Wymagania techniczne</h2>
+<ol>
+<li>Do korzystania z Aplikacji potrzebny jest smartfon z aktualnym systemem iOS albo Android.</li>
+<li>Synchronizacja, wspólny budżet, funkcje AI i dane rynkowe wymagają dostępu do internetu. Pozostałe funkcje działają bez sieci.</li>
+<li>Synchronizacja i wspólny budżet wymagają zalogowania kontem Google albo Apple.</li>
+</ol>
+<h2>4. Konto</h2>
+<ol>
+<li>Aplikacja działa bez konta. Konto (logowanie kontem Google albo Apple) jest potrzebne do synchronizacji między urządzeniami i do wspólnego budżetu.</li>
+<li>Umowa o świadczenie usług zawierana jest z chwilą rozpoczęcia korzystania z Aplikacji, na czas nieokreślony.</li>
+<li>Możesz w każdej chwili usunąć konto w Ustawieniach (przytrzymując „Usuń konto"). Usunięcie konta kończy umowę i usuwa Twoje dane z serwera na zasadach opisanych w Polityce prywatności. Możesz też po prostu przestać korzystać z Aplikacji i ją odinstalować.</li>
+</ol>
+<h2>5. Wspólny budżet</h2>
+<ol>
+<li>Właściciel budżetu może zaprosić domowników kodem zaproszenia. Domownicy widzą wspólne wpisy i mogą je dodawać, zmieniać i usuwać.</li>
+<li>Zapraszaj tylko osoby, którym ufasz, i tylko za ich zgodą. Odpowiadasz za to, jakie dane wpisujesz o innych osobach.</li>
+<li>Wpisy i kategorie oznaczone jako prywatne widzi tylko ich autor.</li>
+<li>Wyjście z budżetu przywraca na telefonie Twój budżet z dnia dołączenia. Wpisy dodane przez Ciebie we wspólnym budżecie zostają u pozostałych domowników.</li>
+</ol>
+<h2>6. Wersja darmowa i premium</h2>
+<ol>
+<li>Podstawowe funkcje Aplikacji są bezpłatne. Wersja darmowa ma limity, na przykład liczbę paragonów odczytywanych przez AI w miesiącu kalendarzowym.</li>
+<li>Wersja premium otwiera dodatkowe funkcje opisane w Aplikacji. Premium może być też przyznawane bezpłatnie, na przykład testerom.</li>
+<li>Premium kupujesz jako subskrypcję miesięczną albo roczną przez sklep z aplikacjami, na warunkach tego sklepu. Przed zakupem zobaczysz cenę i okres subskrypcji. Płatności, zwroty i anulowanie obsługuje sklep.</li>
+<li>Subskrypcja odnawia się automatycznie na kolejny taki sam okres, dopóki jej nie anulujesz. Anulujesz ją w ustawieniach subskrypcji w sklepie. Premium działa wtedy do końca opłaconego okresu.</li>
+<li>Usunięcie konta albo Aplikacji nie anuluje subskrypcji. Trzeba ją anulować w sklepie.</li>
+<li>Zakup jest powiązany z kontem w sklepie. Na nowym telefonie użyj „Przywróć zakup”.</li>
+</ol>
+<h2>7. Zasady korzystania</h2>
+<p>Zabronione jest:</p>
+<ol>
+<li>korzystanie z Aplikacji niezgodnie z prawem albo z Regulaminem,</li>
+<li>próby obchodzenia limitów, zabezpieczeń lub reguł dostępu, w tym do cudzych budżetów,</li>
+<li>zakłócanie działania serwera, w tym masowe lub automatyczne wysyłanie zapytań,</li>
+<li>wprowadzanie treści bezprawnych, w szczególności cudzych danych bez podstawy prawnej.</li>
+</ol>
+<p>Usługodawca może zablokować konto, które narusza te zasady, po wcześniejszym wezwaniu do zaprzestania naruszeń, chyba że naruszenie jest rażące albo zagraża bezpieczeństwu usługi.</p>
+<h2>8. Dane i kopie zapasowe</h2>
+<ol>
+<li>Dane wpisane do Aplikacji należą do Ciebie.</li>
+<li>Bez synchronizacji dane są tylko w telefonie. Usunięcie Aplikacji, utrata albo reset telefonu mogą je bezpowrotnie usunąć. Korzystaj z kopii zapasowej albo synchronizacji w Ustawieniach.</li>
+<li>Usługodawca dokłada starań, żeby usługa działała bez przerw i błędów, ale nie gwarantuje ciągłości działania serwera, usług zewnętrznych (na przykład AI, logowania, danych rynkowych) ani zgodności z każdym urządzeniem.</li>
+</ol>
+<h2>9. Odpowiedzialność</h2>
+<ol>
+<li>Usługodawca odpowiada wobec Ciebie na zasadach przewidzianych w powszechnie obowiązujących przepisach prawa.</li>
+<li>Usługodawca nie odpowiada za decyzje finansowe podjęte na podstawie informacji z Aplikacji ani za błędy w danych wpisanych lub zaimportowanych przez użytkownika, chyba że wynikają one z winy umyślnej lub rażącego niedbalstwa Usługodawcy.</li>
+<li>Postanowienia Regulaminu nie ograniczają uprawnień konsumentów wynikających z bezwzględnie obowiązujących przepisów prawa.</li>
+</ol>
+<h2>10. Reklamacje</h2>
+<ol>
+<li>Reklamacje dotyczące działania Aplikacji zgłaszaj na <strong>domlip12@icloud.com</strong>. Opisz problem, urządzenie i wersję Aplikacji (widoczna na dole Ustawień).</li>
+<li>Usługodawca odpowiada na reklamację w ciągu 14 dni od jej otrzymania.</li>
+<li>Jako konsument możesz skorzystać z pozasądowych sposobów rozwiązywania sporów, na przykład z pomocy miejskiego lub powiatowego rzecznika konsumentów albo wojewódzkiego inspektoratu Inspekcji Handlowej.</li>
+</ol>
+<h2>11. Własność intelektualna</h2>
+<p>Aplikacja, jej wygląd, grafiki, animacje i teksty są chronione prawem autorskim. Otrzymujesz bezpłatną, niewyłączną licencję na korzystanie z Aplikacji na własne, niekomercyjne potrzeby. Nie wolno kopiować, modyfikować ani rozpowszechniać Aplikacji poza tym, na co pozwala prawo.</p>
+<h2>12. Zmiany Regulaminu</h2>
+<ol>
+<li>Usługodawca może zmienić Regulamin z ważnych przyczyn, w szczególności przy zmianie przepisów, zakresu funkcji, wprowadzeniu płatności albo zmianie usług zewnętrznych.</li>
+<li>O zmianach poinformujemy w Aplikacji co najmniej 14 dni przed ich wejściem w życie. Jeśli nie akceptujesz zmian, możesz usunąć konto i przestać korzystać z Aplikacji.</li>
+</ol>
+<h2>13. Postanowienia końcowe</h2>
+<ol>
+<li>Regulamin podlega prawu polskiemu. Nie pozbawia to konsumenta ochrony, jaką zapewniają mu przepisy kraju jego zwykłego pobytu.</li>
+<li>W sprawach nieuregulowanych stosuje się przepisy Kodeksu cywilnego, ustawy o świadczeniu usług drogą elektroniczną, ustawy o prawach konsumenta i RODO.</li>
+</ol>
+<footer><a href="/amounthill-strona/prywatnosc/">Polityka prywatności</a> · <a href="/amounthill-strona/">Strona główna</a></footer>
+</main>
+</body>
+</html>
